@@ -1,33 +1,35 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=4169E1&height=120&section=header"/>
+# Olá, eu sou Thauan Bruno 👋
 
+**Desenvolvedor Full Stack Júnior | Backend, Automação e IA Aplicada**
 
-# Hello everyone!
+Estudante de Engenharia de Computação no IFPB e formado em Desenvolvimento de Software Full Stack pela Cubos Academy. Atuo com desenvolvimento de aplicações web desde 2024, com foco crescente em backend, automações e integração com IA.
 
-📌 Hi! I'm Thauan Bruno, 25 years old, a junior Full Stack Developer and Computer Engineering student at IFPB.
+## O que eu construo
 
-Naturally curious, I'm passionate about technology, languages (English and French), and taking on new challenges as opportunities to learn. I enjoy combining creativity and technical skill in software development, exploring different programming languages, and sharing projects with the community.
+- Aplicações web completas, do banco de dados à interface
+- APIs e integrações entre sistemas
+- Automações em Python, incluindo controle de navegador via CDP/WebSocket
+- Sistemas de gestão: financeiro, clientes e cobranças
 
-Outside of code, I train jiu-jitsu and do theater — two passions that teach me discipline and communication, which I carry into how I work.
+## Stack
 
-Let's build the future of technology together! 🚀
-<div align="center">  
+**Backend:** Node.js, TypeScript, Python, APIs REST, PostgreSQL, SQL
+**Frontend:** React, Next.js, JavaScript, TypeScript
+**Ferramentas:** Git, GitHub
 
- ----------------------------------------------------------------------------------------------------------------------------
+## Projetos em destaque
 
-## :point_right: About Me:
+- **Sistema de Gestão Financeira** — controle de transações, relatórios e resumo financeiro. React, TypeScript e PostgreSQL.
+- **Sistema de Gestão de Clientes e Cobranças** — cadastro, filtros avançados, relatórios e integração front-end/back-end. Next.js, Node.js e PostgreSQL.
+- **AuditMaster** *(repositório privado)* — automação em Python para um contador, com comunicação Python ↔ Chrome via CDP/WebSocket para identificar e manipular abas abertas.
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devthauanbruno/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/thauan11/)
+## Atualmente
 
-<a href="mailto:thauanb.dev@gmail.com">
-<img src="https://media.tenor.com/kXp0f-dmTXAAAAAi/%E6%94%B6%E5%88%B0-%E5%B7%A5%E4%BD%9C.gif" width="50px" />
-</a>
+- Cursando Engenharia de Computação (IFPB)
+- Aprofundando backend, automação e IA aplicada
+- Buscando oportunidades de estágio e vagas júnior, remotas ou na Paraíba
 
+## Contato
 
-----------------------------------------------------------------------------------------------------------------------------
- ### Hard Skills:
- <img src="https://skillicons.dev/icons?i=java,nodejs,ts,react,mysql,postgres,nextjs,springboot" />
-
-
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=4169E1&height=120&section=footer"/>
- 
+- LinkedIn: https://www.linkedin.com/in/devthauanbruno
+- E-mail: thauanb.dev@gmail.com
